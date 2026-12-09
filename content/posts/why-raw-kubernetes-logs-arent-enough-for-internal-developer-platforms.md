@@ -1,8 +1,8 @@
 ---
 title: "Why Raw Kubernetes Logs Aren't Enough for Internal Developer Platforms"
 date: 2026-09-24
-description: "OpenChoreo uses Fluent Bit's Kubernetes filter to enrich log records with platform metadata at collection time, so an IDP can map logs back to components and projects instead of raw pods and namespaces."
-tags: ["fluentbit", "kubernetes", "openchoreo", "idp", "platform-engineering", "observability"]
+description: "OpenRiti uses Fluent Bit's Kubernetes filter to enrich log records with platform metadata at collection time, so an IDP can map logs back to components and projects instead of raw pods and namespaces."
+tags: ["fluentbit", "kubernetes", "openriti", "idp", "platform-engineering", "observability"]
 image: "/images/blog/blog-partner-fluentbit-openchoreo.png"
 author: "Nilushan Costa, Eric D. Schabell"
 herobg: "/images/blog/1689182792-background-fluent-bit.png"
@@ -10,6 +10,11 @@ heroPosition: "right center"
 ---
 
 ## Introduction
+
+*Editor's note (December 2026): OpenChoreo has been renamed
+[OpenRiti](https://openriti.dev/blog/openchoreo-is-now-openriti/), and this post now uses
+the new name. The screenshots and label examples show the `openchoreo.dev` label prefix
+that OpenRiti workloads carried when this post was published.*
 
 A developer gets paged. Checkout is throwing errors. They open the internal developer
 platform they deployed through, click into logs, and the platform hands back pod names,
@@ -27,13 +32,13 @@ container, it routes to a backend. The gap is semantic. A raw log line carries n
 of a component, a project, or an environment, so the platform has nothing to join on when
 a developer asks a question in the platform's own vocabulary.
 
-[OpenChoreo](https://openchoreo.dev/), an open source CNCF sandbox IDP for Kubernetes,
+[OpenRiti](https://openriti.dev/), an open source CNCF sandbox IDP for Kubernetes,
 closes that gap at collection time rather than at query time. It ships observability as
 part of the platform instead of asking teams to wire up a separate stack, and it surfaces
-logs, metrics, traces and events through OpenChoreo concepts rather than raw Kubernetes
+logs, metrics, traces and events through OpenRiti concepts rather than raw Kubernetes
 primitives.
 
-This article walks through how OpenChoreo does that for one signal – logs, using Fluent Bit.
+This article walks through how OpenRiti does that for one signal – logs, using Fluent Bit.
 
 ## Controlling logs at the source
 
@@ -61,17 +66,17 @@ not whoever wrote the container image.
 
 That's fundamentally a different position to be in. Once we control the shape of the
 record at the source, we can make our logs answer to something other than Kubernetes,
-which is exactly what OpenChoreo does next.
+which is exactly what OpenRiti does next.
 
-## Mapping container logs to OpenChoreo through enrichment
+## Mapping container logs to OpenRiti through enrichment
 
-OpenChoreo runs on a multi-plane architecture. It has a control plane, a data plane, a
+OpenRiti runs on a multi-plane architecture. It has a control plane, a data plane, a
 workflow plane and an observability plane. Each plane has its own job. The job of the
 observability plane, as its name suggests, powers observability features. Once the core
 observability features are installed, platform engineers need to deploy a logs module to
 enable logging.
 
-OpenChoreo supports several logs modules, including ones based on OpenSearch and
+OpenRiti supports several logs modules, including ones based on OpenSearch and
 OpenObserve. Installing these logs modules deploys a Fluent Bit daemonset for log
 collection with a predefined data pipeline.
 
@@ -88,38 +93,38 @@ entries the way we want? We use a
 [Kubernetes filter](https://docs.fluentbit.io/manual/pipeline/filters/kubernetes) in the
 pipeline to enrich our raw log entries with Kubernetes metadata. With this filter, logs
 emitted by a given container will be enriched by that pod's name, namespace, labels etc.
-Some of the labels added are OpenChoreo labels. OpenChoreo adds pod labels to identify
+Some of the labels added are OpenRiti labels. OpenRiti adds pod labels to identify
 which workload the pod belongs to. To understand what each of these labels mean, we need
-to look at a few OpenChoreo concepts.
+to look at a few OpenRiti concepts.
 
-OpenChoreo organizes workloads around namespaces, projects and components. A **component**
+OpenRiti organizes workloads around namespaces, projects and components. A **component**
 is a single deployable piece of software. A **project** is a collection of related
 components and a project can be scoped to a namespace or to the whole cluster.
 
-Before a component can be deployed in OpenChoreo, a `ComponentRelease` is created. It is a
+Before a component can be deployed in OpenRiti, a `ComponentRelease` is created. It is a
 snapshot of the component's configurations. Then a `releaseBinding` is created. A
 `releaseBinding` is a `ComponentRelease` specific to a given environment. Finally,
 Kubernetes artifacts such as Deployment and Service are generated, and the component
 starts executing.
 
-When this deployment creates a pod, OpenChoreo attaches a set of identifying labels, each
+When this deployment creates a pod, OpenRiti attaches a set of identifying labels, each
 prefixed with `openchoreo.dev`. These come in pairs; a name label and its corresponding
 UID label.
 
 Let's look at an example. The following image shows the labels in a pod running in an
-OpenChoreo deployment. This is a microservice from the
+OpenRiti deployment. This is a microservice from the
 [GCP Microservices demo](https://github.com/openchoreo/openchoreo/blob/main/samples/gcp-microservices-demo/README.md).
 As per the label, this pod belongs to the checkout component and is in the development
 environment.
 
-![OpenChoreo labels in a Kubernetes pod](/images/blog/openchoreo-pod-labels.png)
-*Figure 1 - OpenChoreo labels in a Kubernetes pod*
+![OpenRiti labels in a Kubernetes pod](/images/blog/openchoreo-pod-labels.png)
+*Figure 1 - OpenRiti labels in a Kubernetes pod*
 
-Where do these names and UIDs come from? They're not OpenChoreo-specific identifiers
+Where do these names and UIDs come from? They're not OpenRiti-specific identifiers
 layered on top of Kubernetes. They are the underlying Kubernetes object names and UIDs.
 
-While OpenChoreo provides several abstractions over Kubernetes, it does not hide the
-Kubernetes layer underneath. All OpenChoreo objects – namespaces, projects, components
+While OpenRiti provides several abstractions over Kubernetes, it does not hide the
+Kubernetes layer underneath. All OpenRiti objects – namespaces, projects, components
 etc. are Kubernetes objects themselves. Users can access these objects directly as shown
 in the images below.
 
@@ -127,19 +132,19 @@ Figures 2 and 3 show the `kubectl describe` output for the `gcp-microservice-dem
 and the checkout component in it. If you look at the UIDs in these objects, you will see
 that it's the same set of UIDs that we saw in the pod labels above.
 
-![OpenChoreo project UID](/images/blog/openchoreo-project-uid.png)
-*Figure 2 - OpenChoreo project UID*
+![OpenRiti project UID](/images/blog/openchoreo-project-uid.png)
+*Figure 2 - OpenRiti project UID*
 
-![OpenChoreo component UID](/images/blog/openchoreo-component-uid.png)
-*Figure 3 - OpenChoreo component UID*
+![OpenRiti component UID](/images/blog/openchoreo-component-uid.png)
+*Figure 3 - OpenRiti component UID*
 
 Back to where we stopped in the logs pipeline. Due to the Kubernetes filter in Fluent Bit,
 we now have a log entry enriched with metadata. This means it is complete with information
-about its relationship to OpenChoreo entities. Thereafter mapping them to an OpenChoreo
+about its relationship to OpenRiti entities. Thereafter mapping them to an OpenRiti
 component or a project is as easy as querying by the UIDs.
 
 There is a reason log adapters query by UID when fetching logs. In Kubernetes, object
-names can be reused after the original object is deleted. If OpenChoreo queried by name
+names can be reused after the original object is deleted. If OpenRiti queried by name
 instead, a reused name would pull in logs from a completely different, earlier instance of
 that entity. Querying by UID avoids that ambiguity entirely.
 
@@ -150,10 +155,10 @@ process. That means a developer using one should see observability data mapped b
 entities such as components and projects instead of having to comb through raw Kubernetes
 logs.
 
-In OpenChoreo, several logs modules use Fluent Bit for log collection. Its pipeline
-enriches raw logs with OpenChoreo metadata at collection time, and that metadata is what
+In OpenRiti, several logs modules use Fluent Bit for log collection. Its pipeline
+enriches raw logs with OpenRiti metadata at collection time, and that metadata is what
 lets the platform trace logs back to the right component or project when a developer goes
 looking for them.
 
-This is just one piece of how OpenChoreo makes observability in an IDP easier. Learn more
-about [OpenChoreo's observability features here](https://openchoreo.dev/explore/observability/).
+This is just one piece of how OpenRiti makes observability in an IDP easier. Learn more
+about [OpenRiti's observability features here](https://openriti.dev/explore/observability/).
