@@ -9,9 +9,9 @@ logo = "/images/logo.svg"
 logo2 = "/images/logo-white.svg"
 footer_logo = "/images/footer-logo.svg"
 copyright = "© 2015-2025 The Fluent Bit Authors. Fluent Bit is a CNCF graduated project under the Fluent organization"
-lastVersion = "v5.2.1"
-releasedOn = "November 24, 2026"
-noteUrl = "/announcements/v5.2.1/"
+lastVersion = "v5.2.2"
+releasedOn = "December 14, 2026"
+noteUrl = "/announcements/v5.2.2/"
 
    [menu]
     [[menu.main]]

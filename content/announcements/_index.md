@@ -8,4 +8,4 @@ latestVer: true
 ---
 
 
-{{% content "announcements/v5.2/v5.2.1.md" %}}
+{{% content "announcements/v5.2/v5.2.2.md" %}}
