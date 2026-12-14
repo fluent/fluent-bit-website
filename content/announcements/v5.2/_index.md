@@ -6,9 +6,9 @@ herobg: "/images/hero@2x.jpg"
 draft: false
 latestVer: true
 releaseNotes:
-  heading: "Release Notes v5.2.1"
-  version: "v5.2.1"
-  text: "Fluent Bit 5.2.1 adds reusable YAML defaults, expands the browser SDK, and improves telemetry collection and delivery."
+  heading: "Release Notes v5.2.2"
+  version: "v5.2.2"
+  text: "Fluent Bit 5.2.2 changes connection and request limits, checks OAuth2 configuration at startup, and improves telemetry delivery."
 ---
 
-{{% content "announcements/v5.2/v5.2.1.md" %}}
+{{% content "announcements/v5.2/v5.2.2.md" %}}
