@@ -5,10 +5,10 @@
         <div class="row mb-5">
             <div class="col-12 ">                                   
                 <div class="testi-info text-center" data-aos="zoom-out-up">   
-                    <img src="{{$data.image }}"  alt="">
+                    <img src="{{$data.image }}"  alt="{{$data.imageAlt }}">
                     <div class="my-3 text-center">                
                         <!-- Place this tag where you want the button to render. -->
-                        <a class="github-button" href="https://github.com/{{$data.gitUser }}/{{$data.gitRepo }}" data-size="large" data-show-count="true" aria-label="Star webuiprovider/fluent on GitHub">Star</a>        
+                        <a class="github-button" href="https://github.com/{{$data.gitUser }}/{{$data.gitRepo }}" data-size="large" data-show-count="true" aria-label="Star {{$data.gitUser }}/{{strings.TrimSuffix "/" $data.gitRepo }} on GitHub">Star</a>
                         <!-- <iframe src="https://ghbtns.com/github-btn.html?user=webuimaker&repo=fluint&type=star&count=true&size=small" frameborder="0" scrolling="0" width="" height="30" title="GitHub"></iframe> -->
                     </div>                    
                      <p>{{$data.text }}</p> 
