@@ -1,0 +1,24 @@
+# Fluent Bit
+
+> Fluent Bit is a fast, lightweight telemetry agent for logs, metrics, and traces. It collects data from many sources, processes it, and sends it to many destinations. It is open source under the Apache License 2.0 and is a CNCF graduated project under the Fluent organization.
+
+This is the project website. For installation, configuration, and plugin reference, use the documentation index.
+
+## Documentation
+
+- [Documentation index](https://docs.fluentbit.io/manual/llms.txt): machine-readable index of the Fluent Bit manual
+- [Fluent Bit manual](https://docs.fluentbit.io/manual): installation, configuration, and plugin reference
+
+## Website
+
+- [How it works](https://fluentbit.io/how-it-works/): overview of the telemetry pipeline
+- [Release notes](https://fluentbit.io/announcements/): announcements for each release
+- [OpenTelemetry](https://fluentbit.io/opentelemetry/): using Fluent Bit with OpenTelemetry
+- [Fluent Typed Scripting](https://fluentbit.io/fts/): the FTS policy language
+- [Blog](https://fluentbit.io/blog/): articles and tutorials
+- [Community](https://fluentbit.io/community/): Slack, newsletter, and community meeting
+
+## Source code
+
+- [Fluent Bit](https://github.com/fluent/fluent-bit): source code and issues
+- [Documentation source](https://github.com/fluent/fluent-bit-docs): source of the manual

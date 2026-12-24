@@ -3,7 +3,8 @@
 {{ partial "head.html" . }}
 <body>
 
-  {{ $filename :=   .File.ContentBaseName |   lower }}
+  {{ $filename := "not-found" }}
+  {{ with .File }}{{ $filename = .ContentBaseName | lower }}{{ end }}
 
 
   <div class="wrapper" id='{{$filename }}'>    
