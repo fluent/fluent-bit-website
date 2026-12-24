@@ -4,6 +4,7 @@ title = "Fluentbit, High Performance"
 googleAnalytics = "G-93T2VC0VBC"
 
 [params]
+siteUrl = "https://fluentbit.io"
 email = ""
 logo = "/images/logo.svg"
 logo2 = "/images/logo-white.svg"
