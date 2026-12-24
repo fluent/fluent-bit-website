@@ -1,0 +1,18 @@
+{{- /* baseURL is "/", so build full URLs from params.siteUrl. Skip kinds and sections that have no HTML template. */ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {{- range .Data.Pages }}
+  {{- $hasPage := and .RelPermalink (not (in (slice "taxonomy" "term") .Kind)) }}
+  {{- if eq .Kind "section" }}
+    {{- $hasPage = or (templates.Exists (printf "%s/list.html" .Type)) (templates.Exists "_default/list.html") }}
+  {{- end }}
+  {{- if $hasPage }}
+  <url>
+    <loc>{{ site.Params.siteUrl }}{{ .RelPermalink }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</lastmod>
+    {{- end }}
+  </url>
+  {{- end }}
+  {{- end }}
+</urlset>
