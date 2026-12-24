@@ -68,6 +68,7 @@ ctaBoxed:
   enabled: true
   position: 4
   image: /images/cloun-native.svg
+  imageAlt: "Cloud Native Computing Foundation"
   gitUser: "fluent"
   gitRepo: "fluent-bit/"
   text: "Fluent Bit is a CNCF graduated project under the Fluent organization."

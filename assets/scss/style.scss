@@ -568,6 +568,7 @@ header{
   background: #e5f2f7;
   border-color: #2372b8;
 }
+.home-hero .hero-btn-secondary:focus-visible { outline: 3px solid #2372b8; outline-offset: 4px; }
 
 .hero-inner{
   padding: 120px 0px;
@@ -700,7 +701,7 @@ header{
     line-height: 16px;
     text-transform: uppercase;
     letter-spacing: 0.16em;
-    color: #1E88B9;
+    color: #2372B8;
     font-weight: 500;
   }
   h4{
@@ -1162,7 +1163,7 @@ header{
         margin-bottom: 25px;
       }
       p{
-        opacity: 0.6;
+        opacity: 0.75;
       }
 
       .link{
@@ -1747,7 +1748,7 @@ header{
     margin-left: auto;
     margin-right: auto;
   }
-  h2{
+  h1{
     font-weight: normal;
     font-size: 70px;
     line-height: 83px;
@@ -2455,6 +2456,22 @@ header{
   .page-article{
     max-width: 100%;
   }
+}
+
+.page-content,
+.overview .fts-context{
+  a:not(.btn){
+    color: #2372B8;
+    text-decoration: underline;
+
+    &:hover{
+      color: #1C5689;
+    }
+  }
+}
+
+#enterprise .page-content code{
+  color: #C2185B;
 }
 
 .top-sec.page-enterprise,
