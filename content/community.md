@@ -26,12 +26,12 @@ community:
     buttonUrl: "https://chronosphere.io/fluent-bit/#subscribe"
     buttonText: "Sign up"
     tabOpen: "_blank"
-meeting:
-  enabled: true
-  title: Fluent Bit Monthly Community Meeting
-  description: Held approximately every two weeks. Click below to add to your calendar.  
-  buttonUrl: "https://docs.google.com/document/d/1vJvsn8E0SanLO1R0X3RC1qTw0XQK_7q75sZ8IbWAu-g/"
-  buttonText: "Add to calendar"
-  tabOpen: "_blank"
-
 ---
+
+## Get involved
+
+- **Ask a question or share an idea:** use [GitHub Discussions](https://github.com/fluent/fluent-bit/discussions).
+- **Contribute code:** read the [Fluent Bit contributing guide](https://github.com/fluent/fluent-bit/blob/master/CONTRIBUTING.md).
+- **Improve the documentation:** read the [documentation contributing guide](https://github.com/fluent/fluent-bit-docs/blob/master/CONTRIBUTING.md).
+
+Everyone who takes part is expected to follow the [code of conduct](https://github.com/fluent/fluent-bit/blob/master/CODE_OF_CONDUCT.md).
