@@ -1,8 +1,7 @@
 ---
 title: 'Enterprise Services'
 description: >
- The following organizations offer enterprise services for Fluentd and Fluent Bit.  If you would like to list your 
- organization here, please open a pull request in the primary Fluent Bit GitHub repository
+ The following organizations offer enterprise services for Fluentd and Fluent Bit.
 date: 2021-02-10
 headerTheme: light
 herobg: "/images/hero@2x.jpg"
@@ -20,7 +19,7 @@ enterprise:
   - title: Chronosphere
     description: Enterprise telemetry pipeline solution and support services from the creators of Fluent Bit and Calyptia. Recognized as a leader by major analyst firms, Chronosphere also offers a full observability platform.
     logo: /images/chronosphere-logo-vertical.png
-    buttonUrl: "https://chronosphere.io/contact/?utm_source=fluent-bit&utm_medium=referral&utm_content=enterprise-tile"
+    buttonUrl: "https://chronosphere.io/fluent-bit/"
     buttonText: "Learn more"
     tabOpen: "_blank"
   - title: ClearCode
@@ -32,3 +31,14 @@ enterprise:
     buttonText: "Learn more"
     tabOpen: "_blank"
 ---
+
+## List your organization
+
+To add your organization, open a pull request in the [Fluent Bit website repository](https://github.com/fluent/fluent-bit-website) that updates `content/enterprise.md`. The project maintainers review each request.
+
+To be listed:
+
+- Your organization offers commercial services or support for Fluentd or Fluent Bit.
+- Your link goes to a page that mentions your support for the project, not to a sales contact form.
+
+Organizations are listed in alphabetical order.
