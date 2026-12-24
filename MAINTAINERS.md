@@ -4,8 +4,8 @@ Fluent Bit is developed and supported by many individuals and companies.  The fo
 
 | Maintainer Name                                        | Documentation portion    | Company                                                 |
 | :----------------------------------------------------  | ------------------------ | ------------------------------------------------------- |
-| [Eduardo Silva](https://github.com/edsiper)            | All                      | [Pala Alto Networks](https://www.paloaltonetworks.com)  |
-| [Anurag Gupta](https://github.com/agup006)             | All                      | [Pala Alto Networks](https://www.paloaltonetworks.com)  |
-| [Jose Lecaros](https://github.com/lecaros)             | All                      | [Pala Alto Networks](https://www.paloaltonetworks.com)  |
-| [Paige Cruz](https://github.com/paigerduty)            | All                      | [Pala Alto Networks](https://www.paloaltonetworks.com)  |
+| [Eduardo Silva](https://github.com/edsiper)            | All                      | [Palo Alto Networks](https://www.paloaltonetworks.com)  |
+| [Anurag Gupta](https://github.com/agup006)             | All                      | [Palo Alto Networks](https://www.paloaltonetworks.com)  |
+| [Jose Lecaros](https://github.com/lecaros)             | All                      | [Palo Alto Networks](https://www.paloaltonetworks.com)  |
+| [Paige Cruz](https://github.com/paigerduty)            | All                      | [Palo Alto Networks](https://www.paloaltonetworks.com)  |
 | [Eric D. Schabell](https://github.com/eschabell)       | All                      | [SUSE](https://www.suse.com)                            |
