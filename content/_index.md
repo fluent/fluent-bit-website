@@ -12,7 +12,7 @@ hero:
    Bring logs, metrics, and traces together in a fast, lightweight agent. Transform your data and send it to the backends you choose, with native OpenTelemetry support.
   buttons:
     - btnText: Get started
-      btnUrl: "https://docs.fluentbit.io/manual/installation/downloads"
+      btnUrl: "https://docs.fluentbit.io/manual/getting-started/quickstart"
     - btnText: How it works
       btnUrl: "/how-it-works/"
       secondary: true
