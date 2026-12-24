@@ -116,7 +116,8 @@
     .fot-logo{
       display: none !important;
     }
-    footer .copyright .copy-info{
+    footer .copyright .copy-info,
+    footer .copyright .trademark-info{
       text-align: center;
     }
 
@@ -360,7 +361,8 @@
     .footer-right.new-footer{
 
     }
-    .copyright .copy-info{
+    .copyright .copy-info,
+    .copyright .trademark-info{
         text-align: center;
     }
   } 
