@@ -3,6 +3,9 @@ languageCode = "en-us"
 title = "Fluentbit, High Performance"
 googleAnalytics = "G-93T2VC0VBC"
 
+[security.funcs]
+  getenv = ['^HUGO_', '^CI$', '^CF_PAGES_BRANCH$']
+
 [params]
 siteUrl = "https://fluentbit.io"
 email = ""

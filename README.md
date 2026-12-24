@@ -74,3 +74,5 @@ hugo
 This website is published with Cloudflare Pages.
 
 Cloudflare Pages is linked directly to this GitHub repository, so merged changes are automatically built and published through the connected deployment pipeline.
+
+Google Analytics loads only in production builds of the `main` branch, not in pull request previews or with `hugo server`.

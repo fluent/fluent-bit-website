@@ -1,6 +1,9 @@
 {{$lastVer := .Site.Params.lastVersion}}
 {{$releasedOn := .Site.Params.releasedOn}}
+{{- /* Cloudflare Pages sets CF_PAGES_BRANCH on every build. Previews use other branch names. */ -}}
+{{ if and hugo.IsProduction (in (slice "" "main") (getenv "CF_PAGES_BRANCH")) }}
 {{ template "_internal/google_analytics.html" . }}
+{{ end }}
 <footer class="section pb-0">
     
     <div class="container pb-5 d-none">
