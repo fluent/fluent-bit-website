@@ -151,7 +151,7 @@ In v4.0.4, `in_tail` now uses **`fstat()`-based rotation detection**, making it 
 ### 🛠️ How to Upgrade
 
 Fluent Bit v4.0.4 is available now:
-- 📦 [Download Packages](https://fluentbit.io/download/)
+- 📦 [Download Packages](https://docs.fluentbit.io/manual/installation/downloads)
 - 🐳 [Docker Images](https://hub.docker.com/r/fluent/fluent-bit)
 - 📚 [Documentation](https://docs.fluentbit.io/)
 
