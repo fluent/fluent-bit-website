@@ -14,8 +14,6 @@ aliases:
 *This post is [republished from the Chronosphere blog](https://chronosphere.io/learn/fluent-bit-v3/). 
 With [Chronosphere’s acquisition of Calyptia](https://chronosphere.io/news/chronosphere-acquires-calyptia/) in 2024, Chronosphere became the [primary corporate sponsor of Fluent Bit](https://chronosphere.io/fluent-bit/). Eduardo Silva — the original creator of Fluent Bit and co-founder of Calyptia — leads a team of Chronosphere engineers dedicated full-time to the project, ensuring its continuous development and improvement.*
 
-![Fluent Bit v3](/images/blog/1710511162-fluentbitv3_creatives_1600x836.png)
-
 # Fluent Bit v3 gives users greater control of their data and telemetry pipelines
 
 This week at KubeCon + CloudNativeCon EU in Paris, we are announcing the release of 
