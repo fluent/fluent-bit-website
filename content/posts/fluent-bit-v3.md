@@ -32,7 +32,7 @@ for their contributions to the Fluent Bit v3 release. We are excited to continue
 the vision of building the most performant and versatile open source agent for collecting, 
 processing, transforming, and routing telemetry data. 
 
-![We are celebrating 13 billion downloads](/images/blog/1710511305-13billion_creatives_twitter.png)
+![We are celebrating 13 billion downloads](/images/blog/1710511305-13billion-creatives-twitter.png)
 
 Earlier this month, Fluent Bit surpassed 13 billion downloads from DockerHub — 
 a massive accomplishment demonstrating the acceleration in adoption since it hit one 

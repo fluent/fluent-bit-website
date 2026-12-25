@@ -53,7 +53,7 @@ We’ve covered just the highlights of what Fluent Bit v2.2 offers. [Check out t
 
 To see for yourself how Fluent Bit can enhance your data pipelines, [try it now](https://docs.fluentbit.io/manual/installation/getting-started-with-fluent-bit). 
 
-![Half-day Training](/images/blog/1697140572-summerseries_website-image.png)
+![Half-day Training](/images/blog/1697140572-summerseries-website-image.webp)
 
 New to Fluent Bit? Check out our [Fluent Bit half-day training](https://calyptia.com/events/fluent-bit-half-day-training), available on demand. The three-part series covers:
 
