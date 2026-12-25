@@ -1587,6 +1587,17 @@ header{
     color: $dark;
   }
 }
+
+// Keep long links and wide tables inside the page on small screens.
+.blog-single .post-content{
+  overflow-wrap: break-word;
+}
+.blog-single .post-content > table,
+.announcement-article > table{
+  display: block;
+  overflow-x: auto;
+}
+
 .sidebar .card-columns{
   column-count: 1;
 }
@@ -2689,7 +2700,8 @@ header{
 .hbspt-form iframe.hs-form-iframe {background: none!important;}
 
 .highlight>div{
-  padding: 10px
+  padding: 10px;
+  overflow-x: auto;
 }
 
 
