@@ -26,6 +26,19 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+// Darker than Bootstrap's defaults, for enough contrast on light backgrounds.
+a{
+  color: #2372B8;
+
+  &:hover{
+    color: #1C5689;
+  }
+}
+
+code{
+  color: #C2185B;
+}
+
 .py-100{padding: 100px 0px;}
 
 .mb-8, .my-8 {
@@ -1504,7 +1517,6 @@ header{
         margin: 10px 0px;
     }
     p{
-      opacity: 0.6;
       flex: none;
       order: 3;
       flex-grow: 0;
@@ -1552,7 +1564,7 @@ header{
       font-size: 14px;
       line-height: 20px;
       font-feature-settings: 'ordn' on;
-      color: #7B8395;
+      color: #556070;
     }
   }
   tbody{
@@ -1966,7 +1978,7 @@ header{
     line-height: 24px;
     display: flex;
     align-items: center;
-    color: #338BC3;
+    color: #2372B8;
   }
   h3{
     font-weight: normal;
@@ -2048,7 +2060,7 @@ header{
     line-height: 24px;
     display: flex;
     align-items: center;
-    color: #338BC3;
+    color: #2372B8;
   }
   h5{
     font-style: normal;
@@ -2212,7 +2224,7 @@ header{
   }
 
   a{
-    color: #0F8B8D;
+    color: #2372B8;
     font-weight: 500;
     text-decoration: underline;
     text-decoration-thickness: 1.5px;
@@ -2234,6 +2246,11 @@ header{
     padding: 2px 6px;
     color: #C2410C;
     font-size: 0.92em;
+  }
+
+  .highlight code{
+    background: transparent;
+    color: inherit;
   }
 
   blockquote{
@@ -2356,8 +2373,7 @@ header{
           /* identical to box height, or 143% */
           font-feature-settings: 'ordn' on;
 
-          /* #7B8395 */
-          color: #7B8395;
+          color: #556070;
         }
       }
       tbody{
@@ -2479,10 +2495,6 @@ header{
       color: #1C5689;
     }
   }
-}
-
-#enterprise .page-content code{
-  color: #C2185B;
 }
 
 .top-sec.page-enterprise,

@@ -24,7 +24,7 @@
                                         <h6>
                                             {{ .Title | safeHTML }}
                                         </h6>                                            
-                                        <p>{{ .Params.description | safeHTML }}</p>
+                                        <p>{{ .Params.description | plainify | safeHTML }}</p>
                                         <!-- <a href="{{ .Permalink }}" class="read-link ">Read more <i class="fa fa-long-arrow-right"></i></a> -->
                                     </div>
                                 </div>
