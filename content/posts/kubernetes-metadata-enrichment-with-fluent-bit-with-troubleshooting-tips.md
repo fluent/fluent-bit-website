@@ -66,7 +66,9 @@ We then strip of *kube\_tag\_prefix*:
 
 Now we can extract the relevant fields with a regex:
 
-*(?<pod\_name>[a-z0-9](?:[-a-z0-9]\*[a-z0-9])?(?:\.[a-z0-9]([-a-z0-9]\*[a-z0-9])?)\*)\_(?<namespace\_name>[^\_]+)\_(?<container\_name>.+)-(?<container\_id>[a-z0-9]{64})\.log$*
+```
+(?<pod_name>[a-z0-9](?:[-a-z0-9]*[a-z0-9])?(?:\.[a-z0-9]([-a-z0-9]*[a-z0-9])?)*)_(?<namespace_name>[^_]+)_(?<container_name>.+)-(?<container_id>[a-z0-9]{64})\.log$
+```
 
 * pod\_name  = *apache-logs-annotated*
 * namespace = *default*
